@@ -41,6 +41,6 @@ flowchart LR
 3. Nạp `top_fft_eth_rtl.bit` lên FPGA qua Vivado Hardware Manager.
 4. Gạt `SW[1:0]` chọn chế độ (`00`: FFT, `01`: ảnh xám `64×64`, `10`: ảnh màu Logo KMA `128×128`), `SW[2]` chọn tốc độ chuẩn/Turbo, `SW[3]` chọn gửi theo đợt/liên tục, rồi nhấn `BTN0` để phát.
 
-## Video demo sản phẩm
+## Video demo kết quả
 
 - Xem video chạy thực tế trên bo mạch Digilent Arty A7-35T: [Google Drive — Video sản phẩm](https://drive.google.com/drive/folders/1Jy42_CPNDldgpSgS7Kp83WfarJnvk5bb?usp=drive_link)
