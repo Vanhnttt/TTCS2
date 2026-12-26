@@ -21,7 +21,7 @@ flowchart LR
 - **`clk_rst_gen.v`**: Dùng MMCM tạo xung hệ thống 100 MHz và xung tham chiếu 25 MHz cấp cho chip PHY, giữ reset PHY 10 ms rồi chờ đường truyền 100 Mbps ổn định.
 - **`nco_sine_gen.v`**: Sinh sóng sin 1024 mẫu (128 chu kỳ nguyên, biên độ 12.000) xuất theo chuẩn AXI4-Stream vào lõi FFT.
 - **`fft_1024_rtl.v`**: Lõi FFT 1024 điểm Radix-2 DIT tại chỗ dùng RAM hai cổng đơn, ROM 512 hệ số xoay Q1.14 (`fft_twiddle_rom.mem`) và DSP48E1, hệ số chia tổng 1/2048 chống tràn.
-- **`img_stream_gen.v`**: Phát ảnh xám động `64×64` (`IMG1`) và ảnh màu Logo KMA `128×128` RGB24 (`IMG2`) lưu sẵn trong 16 khối BRAM (`img_logo_kma.mem`).
+- **`img_stream_gen.v`**: Phát ảnh xám động `64×64` và ảnh màu Logo KMA `128×128` RGB24 lưu sẵn trong 16 khối BRAM .
 - **`eth_udp_mii_tx.v` & `eth_crc32.v`**: Đóng gói khung Ethernet II, IPv4 (tính tổng kiểm RFC 791), UDP cổng `8080`, tiêu đề ứng dụng 20 byte, tính mã CRC-32 song song 4-bit và phát ra giao diện MII ở 25 MHz.
 - **`top_fft_eth_rtl.v`**: Tích hợp các khối, đồng bộ hai miền xung nhịp 100 MHz và 25 MHz qua bộ đệm Chunk BRAM 256×32-bit, xử lý công tắc `SW0..SW3`, nút `BTN0` và 4 đèn `LED0..LED3`.
 
