@@ -1,0 +1,17 @@
+# Vivado & simulation build artifacts
+vivado_proj/
+.Xil/
+sim_work*/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+pc_software/FFT_Captures/
+pc_software/arty_*.png
