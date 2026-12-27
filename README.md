@@ -1,6 +1,7 @@
 # Stream dữ liệu FFT và Hình ảnh qua Ethernet trên FPGA
 
-**Báo cáo Thực tập cơ sở 2:** [Bao_cao_TTCS2.pdf](https://cdn.jsdelivr.net/gh/Vanhnttt/TTCS2@main/Bao_cao_TTCS2.pdf)
+**Báo cáo Thực tập cơ sở 2:** [Bao_cao_TTCS2.pdf](https://cdn.jsdelivr.net/gh/Vanhnttt/TTCS2@main/Bao_cao_TTCS2.pdf)<br>
+**Video demo kết quả:** [Google Drive — Video sản phẩm](https://drive.google.com/drive/folders/1Jy42_CPNDldgpSgS7Kp83WfarJnvk5bb?usp=drive_link)
 
 Dự án thiết kế hệ thống tính phổ FFT 1024 điểm và truyền dữ liệu phổ, hình ảnh từ kit Digilent Arty A7-35T về máy tính qua cổng Ethernet 100 Mbps dùng giao thức UDP.
 
@@ -43,7 +44,3 @@ flowchart LR
 2. Cài thư viện Python (`pip install -r pc_software/requirements.txt`) rồi chạy `fft_dashboard.py` hoặc `receive_image.py`.
 3. Nạp `top_fft_eth_rtl.bit` lên FPGA qua Vivado Hardware Manager.
 4. Gạt `SW[1:0]` chọn chế độ (`00`: FFT, `01`: ảnh xám `64×64`, `10`: ảnh màu Logo KMA `128×128`), `SW[2]` chọn tốc độ chuẩn/Turbo, `SW[3]` chọn gửi theo đợt/liên tục, rồi nhấn `BTN0` để phát.
-
-## Video demo kết quả
-
-- Xem video chạy thực tế trên bo mạch Digilent Arty A7-35T: [Google Drive — Video sản phẩm](https://drive.google.com/drive/folders/1Jy42_CPNDldgpSgS7Kp83WfarJnvk5bb?usp=drive_link)
