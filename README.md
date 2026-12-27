@@ -32,6 +32,7 @@ flowchart LR
 - `sim/`: Testbench mô phỏng toàn hệ thống (`tb_top_system.sv`).
 - `scripts/`: Script dựng dự án, nạp FPGA và tạo tệp `.mem`.
 - `pc_software/`: Chương trình Python thu nhận phổ FFT (`fft_dashboard.py`), nhận ảnh (`receive_image.py`) và đo tốc độ (`test_udp_speed.py`).
+- `report/`: Báo cáo Thực tập cơ sở 2 (`Bao_cao_TTCS2.pdf`).
 - `top_fft_eth_rtl.bit`: Tệp bitstream biên dịch sẵn để nạp lên kit.
 
 ## Cách chạy nhanh
