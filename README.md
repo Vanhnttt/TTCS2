@@ -1,5 +1,7 @@
 # Stream dữ liệu FFT và Hình ảnh qua Ethernet trên FPGA
 
+**Báo cáo Thực tập cơ sở 2:** [Bao_cao_TTCS2.pdf](report/Bao_cao_TTCS2.pdf)
+
 Dự án thiết kế hệ thống tính phổ FFT 1024 điểm và truyền dữ liệu phổ, hình ảnh từ kit Digilent Arty A7-35T về máy tính qua cổng Ethernet 100 Mbps dùng giao thức UDP.
 
 ## Sơ đồ liên kết các khối
